@@ -30,7 +30,7 @@ Proyek ini bertujuan untuk memonitor kualitas air secara real-time menggunakan s
 - Pastikan semua sensor terhubung ke pin ADC ESP32.
 
 ### 6. Upload Program
-- Buka kode program gabungan pada folder `ESP32`.
+- Buka kode program gabungan pada folder `PROGRAM_ESP32`.
 - Klik tombol **Upload** di Arduino IDE untuk mengunggah program ke ESP32.
 
 ### 7. Monitoring Data
@@ -60,7 +60,7 @@ Proyek ini bertujuan untuk memonitor kualitas air secara real-time menggunakan s
    - Tidak memerlukan library khusus, cukup gunakan fungsi `analogRead()` pada Arduino IDE.
 3. **Pemrograman**
    - Tulis kode untuk membaca data dari ketiga sensor secara bersamaan dan kirimkan ke platform IoT (misal: ThingSpeak, Blynk, MQTT, dsb).
-   - Contoh kode gabungan tersedia pada folder `ESP32`.
+   - Contoh kode gabungan tersedia pada folder `PROGRAM_ESP32`.
 4. **Pengujian**
    - Uji sensor dengan sampel air berbeda dan pastikan data terbaca dengan benar di Serial Monitor.
 5. **Integrasi IoT**
@@ -106,6 +106,43 @@ Berikut adalah ilustrasi sederhana topologi wiring antara ESP32 dan sensor-senso
 > *Catatan:*
 > - Beberapa sensor dapat menggunakan 3.3V atau 5V, cek datasheet sensor Anda.
 > - Pastikan pin sinyal sensor dihubungkan ke pin ADC (analog input) pada ESP32.
+
+## Filter Air Sederhana
+
+Selain monitoring, repo ini memuat rancangan filter air sederhana yang dibuat sebagai program kerja KKN kelompok 068 di Teganing 3 (sosialisasi teknologi tepat guna). Alat ini meniru prinsip filter air FRP dengan biaya yang jauh lebih murah.
+
+> **Penting:** Rancangan ini belum diuji laboratorium, serta efek samping dan dampak jangka panjangnya belum diketahui. Jangan anggap air hasil saringan aman diminum tanpa pengujian.
+
+### Masalah Air yang Dibahas
+- Air yang mengandung logam (besi, mangan, tembaga, dan lainnya).
+- Air keruh dan kotor.
+- Air berbau dan berwarna.
+- Air berkapur (sadah).
+
+### Bahan dan Fungsi
+
+| Bahan | Fungsi | Kisaran Harga |
+|-------|--------|---------------|
+| Pasir silika (16/30 mesh) | Menyaring lumpur, kotoran, dan partikel besar | Rp 7.000/kg |
+| Batu zeolit | Mengurangi mineral dan kapur | Rp 17.600/kg |
+| Karbon aktif | Menghilangkan bau, warna, dan rasa | Rp 8.000/kg |
+| Resin softener | Menghilangkan ion kalsium dan magnesium | Rp 20.000/kg |
+| Dakron/busa | Menyekat antar bahan dan menyaring kotoran | Rp 2.000/pcs |
+| Housing filter | Wadah media filter | Rp 51.000/pcs |
+| Pipa 3" | Alternatif housing filter | Rp 3.300/cm |
+| Sambungan pipa (vlook sock) 3" ke ¾" | Penghubung housing alternatif | Rp 16.500/pcs |
+| Pipa ¾" | Mengalirkan air dari sumber ke filter | Rp 10.000/m |
+| Drat ¾" | Menyambung pipa ke housing | Rp 4.000/pcs |
+
+Harga hanya perkiraan dan dapat berbeda di setiap toko.
+
+### Berkas
+- [Materi filter air](FILTER%20AIR/Dokumen/1.%20MATERI%202%20FILTER%20AIR.docx)
+- [Alat dan bahan](FILTER%20AIR/Dokumen/2.%20ALAT%20DAN%20BAHAN%20FILTER%20AIR.docx)
+- [Skema filter air (PDF)](FILTER%20AIR/Dokumen/3.%20Filter%20Air.pdf)
+- [Rangkaian acara sosialisasi](FILTER%20AIR/Dokumen/4.%205RANGKAIAN%20ACARA.docx)
+- [Materi teknologi tepat guna](FILTER%20AIR/Dokumen/MATERI%20TEKNOLOGI%20TEPAT%20GUNA.docx)
+- [Model 3D dan gambar teknik](FILTER%20AIR/CAD/) (Autodesk Inventor; assembly utama `Filter Air.iam`)
 
 ## Referensi
 
