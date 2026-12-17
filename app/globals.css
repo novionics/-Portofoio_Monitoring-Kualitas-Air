@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-paper: #f4f8f8;
+  --color-ink: #10282b;
+  --color-deep: #0b5563;
+  --color-silt: #8a5a1f;
+  --color-mist: #cfe0e1;
+  --font-sans: var(--font-source-sans);
+  --font-display: var(--font-bricolage);
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-size: 1.125rem;
+  line-height: 1.65;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+  color: var(--color-deep);
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-silt);
+  outline-offset: 2px;
+}
+
+/* Long-form text: articles and the case study */
+.prose { max-width: 70ch; }
+.prose h1 { font-size: 2.5rem; font-weight: 700; margin-bottom: 1rem; }
+.prose h2 { font-size: 1.6rem; font-weight: 700; margin: 2.5rem 0 0.75rem; }
+.prose h3 { font-size: 1.25rem; font-weight: 600; margin: 1.5rem 0 0.5rem; }
+.prose p, .prose ul, .prose ol, .prose table, .prose figure { margin-bottom: 1rem; }
+.prose ul { list-style: disc; padding-left: 1.4rem; }
+.prose ol { list-style: decimal; padding-left: 1.4rem; }
+.prose a { color: var(--color-deep); text-decoration: underline; overflow-wrap: anywhere; }
+.prose img { max-width: 100%; height: auto; }
+.prose blockquote { border-left: 4px solid var(--color-silt); padding-left: 1rem; margin-bottom: 1rem; }
+.table-scroll { overflow-x: auto; }
+.prose table { border-collapse: collapse; width: 100%; }
+.prose th, .prose td { border: 1px solid var(--color-mist); padding: 0.4rem 0.7rem; text-align: left; vertical-align: top; }
