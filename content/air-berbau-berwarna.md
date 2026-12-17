@@ -6,6 +6,8 @@ order: 5
 
 Bau dan warna bisa menandakan adanya pencemaran. Tanda berikut membantu menduga penyebabnya, tetapi bukan pengganti uji laboratorium.
 
+> Jangan diminum atau dipakai memasak. Cari sumber lain sampai penyebabnya diketahui dan diatasi.
+
 | Yang terlihat dan tercium | Kemungkinan penyebab | Catatan |
 |---|---|---|
 | Kuning kecoklatan, berbau karat | Besi atau mangan tinggi | Bisa terasa seperti logam |

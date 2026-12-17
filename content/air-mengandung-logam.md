@@ -25,6 +25,8 @@ Bila dikonsumsi terus-menerus, logam berat dapat menyebabkan kerusakan hati dan 
 - **Destilasi** memisahkan air dari zat terlarut, termasuk logam.
 - Bila dicurigai tercemar limbah atau bahan beracun, **pakai sumber air lain**. Merebus tidak menghilangkan zat kimia.
 
+Merebus justru dapat memekatkan logam karena sebagian air menguap. Filter sederhana di situs ini belum terbukti menghilangkan logam berat.
+
 ## Rujukan
 
 - [CDC: Household Water Treatment](https://www.cdc.gov/global-water-sanitation-hygiene/about/about-household-water-treatment.html)

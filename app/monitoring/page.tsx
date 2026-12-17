@@ -13,7 +13,7 @@ export default function MonitoringPage() {
   return (
     <>
       <h1 className="text-4xl font-bold">Monitoring kualitas air</h1>
-      <p className="mt-3">Data bisa berasal dari program simulasi.</p>
+      <p className="mt-3">Data bisa berasal dari program simulasi. Angka di halaman ini bukan penilaian layak minum.</p>
       {config ? <Dashboard config={config} /> : <p className="mt-8 font-semibold">Monitoring belum dikonfigurasi</p>}
     </>
   );

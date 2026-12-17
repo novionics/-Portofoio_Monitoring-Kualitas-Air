@@ -7,11 +7,13 @@
     <path d="M425 100h120v45h-120z M437 145h96v180q0 25-25 25h-46q-25 0-25-25z"/>
     <path d="M395 110h30v24h-30z M545 110h30v24h-30z"/>
   </g>
+  <!-- Part F: centre tube inside the housing -->
+  <path d="M476 145h18v170h-18z" fill="#ffffff" stroke="#8a5a1f" stroke-width="2"/>
   <g stroke="#8a5a1f" stroke-width="1.2" fill="none">
-    <path d="M205 125v180 M198 125h14 M198 305h14 M590 100v250 M583 100h14 M583 350h14"/>
+    <path d="M205 125v180 M198 125h14 M198 305h14 M555 145v170 M548 145h14 M548 315h14"/>
   </g>
   <text x="218" y="220">20 cm</text>
-  <text x="596" y="230" font-size="14">26 cm</text>
+  <text x="562" y="235" font-size="14">26 cm</text>
   <g text-anchor="middle">
     <text x="150" y="30" font-weight="bold">Pilihan 1: pipa 3″</text>
     <text x="485" y="30" font-weight="bold">Pilihan 2: housing filter</text>
@@ -19,7 +21,8 @@
     <text x="150" y="392">pipa ¾″</text>
     <text x="150" y="220">pipa 3″</text>
     <text x="485" y="127">tutup</text>
-    <text x="485" y="240">housing</text>
+    <text x="485" y="338" font-size="13">housing</text>
+    <text x="485" y="372">pipa tengah ¾″ (26 cm)</text>
     <text x="410" y="160">drat ¾″</text>
     <text x="560" y="90">drat ¾″</text>
     <text x="320" y="412" font-size="13">Skema, tidak berskala</text>

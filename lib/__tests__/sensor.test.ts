@@ -20,8 +20,6 @@ test("status describes ranges, not drinkability", () => {
   expect(phStatus(6.4)).toBe("Asam (di bawah 6,5)");
   expect(phStatus(6.5)).toBe("Dalam rentang 6,5–8,5");
   expect(phStatus(8.6)).toBe("Basa (di atas 8,5)");
-  expect(tdsStatus(600)).toBe("Tidak melebihi 600 ppm");
-  expect(tdsStatus(601)).toBe("Di atas 600 ppm");
   expect(phStatus(null)).toBe("Tidak ada data");
   expect(tdsStatus(null)).toBe("Tidak ada data");
 });

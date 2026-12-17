@@ -18,13 +18,13 @@ Tabung filter FRP pabrikan berharga sekitar Rp 3–4 juta. Kami membuat alternat
 
 ![Skema dua pilihan badan filter](/diagram-filter.svg)
 
-Media yang dipakai: pasir silika, batu zeolit, karbon aktif, resin softener, dan dakron. Bahan termahal adalah housing filter siap pakai (sekitar Rp 51.000); pipa 3 inci dengan sambungan menjadi alternatifnya. Semua harga adalah perkiraan saat KKN. Rinciannya ada di [artikel filter air](/dokumentasi/filter-air).
+Media yang dipakai: pasir silika, batu zeolit, karbon aktif, resin softener, dan dakron. Badan filternya bisa housing siap pakai (sekitar Rp 51.000) atau pipa 3 inci 20 cm (sekitar Rp 6.600) dengan dua sambungan. Semua harga adalah perkiraan saat KKN. Rinciannya ada di [artikel filter air](/dokumentasi/filter-air).
 
 Komponen dimodelkan di Autodesk Inventor. [Lihat file CAD](${CAD_URL}).
 
 ## Alat IoT
 
-ESP32 membaca tiga sensor dan mengirim hasilnya ke database Supabase.
+Alat ini proyek terpisah yang dikerjakan novionics, bukan bagian dari program KKN dan tidak dinyatakan terpasang di Teganing 3. ESP32 membaca tiga sensor dan mengirim hasilnya ke database Supabase.
 
 | Sensor | Pin ESP32 |
 |---|---|
@@ -50,7 +50,7 @@ export default function ProjectPage() {
     <article className="prose">
       <h1>Filter air dan monitoring kualitas air</h1>
       <p>
-        Proyek kelompok KKN 068. novionics mengerjakan bagian teknik dan IoT.{" "}
+        Filter air adalah proyek kelompok KKN 068, dengan novionics di bagian teknik. Monitoring IoT dikerjakan novionics.{" "}
         <Link href="/dokumentasi">Baca dokumentasi air</Link>.
       </p>
       <Markdown>{story}</Markdown>

@@ -36,7 +36,7 @@ export function phStatus(ph: number | null): string {
 
 export function tdsStatus(tds: number | null): string {
   if (tds === null) return "Tidak ada data";
-  return tds > 600 ? "Di atas 600 ppm" : "Tidak melebihi 600 ppm";
+  return tds < 300 ? "Di bawah 300 ppm" : "300 ppm atau lebih";
 }
 
 export function getSupabaseConfig(url?: string, anonKey?: string): SupabaseConfig | null {

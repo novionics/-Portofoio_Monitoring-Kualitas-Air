@@ -13,10 +13,10 @@ export default function Home() {
         <div>
           <h1 className="text-4xl font-bold lg:text-[2.75rem]">Menyaring dan memantau air, dari dusun sampai dashboard</h1>
           <p className="mt-5 max-w-xl">
-            Filter air sederhana karya kelompok KKN 068 untuk warga Teganing 3, dilengkapi alat monitoring
-            kualitas air berbasis ESP32.
+            Filter air sederhana karya kelompok KKN 068 untuk warga Teganing 3, dan proyek terpisah berupa alat
+            monitoring kualitas air berbasis ESP32.
           </p>
-          <p className="mt-3 max-w-xl">Dibuat oleh novionics, pada bagian teknik dan IoT.</p>
+          <p className="mt-3 max-w-xl">Website dan alat IoT oleh novionics, yang juga mengerjakan bagian teknik filter.</p>
         </div>
         {/* eslint-disable-next-line @next/next/no-img-element -- static SVG, nothing to optimize */}
         <img src="/diagram-filter.svg" alt="Skema dua pilihan badan filter air" width={640} height={420} className="h-auto w-full border border-mist" />
