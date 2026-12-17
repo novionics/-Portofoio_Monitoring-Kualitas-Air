@@ -2,6 +2,21 @@
 
 Proyek ini bertujuan untuk memonitor kualitas air secara real-time menggunakan sensor pH, turbidity, dan TDS yang terhubung ke mikrokontroler ESP32, serta mengirimkan data ke platform IoT.
 
+## Website
+
+Website portofolio dan dokumentasi air (Next.js).
+
+```bash
+npm install
+cp .env.example .env.local   # isi URL dan anon key Supabase
+npm run dev
+npm test
+```
+
+- Tanpa dua environment variable tersebut, halaman Monitoring menampilkan "Monitoring belum dikonfigurasi".
+- Skema tabel ada di `supabase/water_quality.sql`. Perhatian: file itu diawali `DROP TABLE`.
+- Di Vercel: kosongkan **Root Directory** (sebelumnya `WEBSITE`), pilih preset Next.js, lalu tambahkan `NEXT_PUBLIC_SUPABASE_URL` dan `NEXT_PUBLIC_SUPABASE_ANON_KEY`.
+
 ## Langkah-langkah Instalasi dan Penggunaan
 
 ### 1. Instalasi Arduino IDE

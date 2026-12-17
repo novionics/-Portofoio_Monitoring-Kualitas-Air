@@ -6,9 +6,9 @@ export function Markdown({ children }: { children: string }) {
     <ReactMarkdown
       remarkPlugins={[remarkGfm]}
       components={{
-        table: ({ node: _node, ...props }) => (
+        table: ({ children }) => (
           <div className="table-scroll" tabIndex={0}>
-            <table {...props} />
+            <table>{children}</table>
           </div>
         ),
       }}
