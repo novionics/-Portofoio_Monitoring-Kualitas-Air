@@ -11,3 +11,14 @@ test("unknown or path-like slug returns undefined", () => {
   expect(getArticle("tidak-ada")).toBeUndefined();
   expect(getArticle("../package")).toBeUndefined();
 });
+
+test("all seven articles exist in order", () => {
+  expect(getArticles().map((a) => a.slug)).toEqual([
+    "dasar-air", "parameter-kualitas", "air-mengandung-logam", "air-keruh",
+    "air-berbau-berwarna", "air-berkapur", "filter-air",
+  ]);
+});
+
+test("filter article carries the safety warning", () => {
+  expect(getArticle("filter-air")?.body).toContain("belum diuji lab");
+});

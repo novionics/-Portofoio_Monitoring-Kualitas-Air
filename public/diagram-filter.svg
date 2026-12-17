@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Arial, sans-serif" font-size="15" fill="#10282b">
+  <rect width="640" height="420" fill="#ffffff"/>
+  <g stroke="#0b5563" stroke-width="2.5" fill="#e6f0f0">
+    <!-- Option A: 3 inch pipe with reducers -->
+    <path d="M135 60h30v35h-30z M110 95h80l-0 30h-80z M118 125h64v180h-64z M110 305h80v30h-80z M135 335h30v35h-30z"/>
+    <!-- Option B: ready-made housing -->
+    <path d="M425 100h120v45h-120z M437 145h96v180q0 25-25 25h-46q-25 0-25-25z"/>
+    <path d="M395 110h30v24h-30z M545 110h30v24h-30z"/>
+  </g>
+  <g stroke="#8a5a1f" stroke-width="1.2" fill="none">
+    <path d="M205 125v180 M198 125h14 M198 305h14 M590 100v250 M583 100h14 M583 350h14"/>
+  </g>
+  <text x="218" y="220">20 cm</text>
+  <text x="596" y="230" font-size="14">26 cm</text>
+  <g text-anchor="middle">
+    <text x="150" y="30" font-weight="bold">Pilihan 1: pipa 3″</text>
+    <text x="485" y="30" font-weight="bold">Pilihan 2: housing filter</text>
+    <text x="150" y="52">pipa ¾″</text>
+    <text x="150" y="392">pipa ¾″</text>
+    <text x="150" y="220">pipa 3″</text>
+    <text x="485" y="127">tutup</text>
+    <text x="485" y="240">housing</text>
+    <text x="410" y="160">drat ¾″</text>
+    <text x="560" y="90">drat ¾″</text>
+    <text x="320" y="412" font-size="13">Skema, tidak berskala</text>
+  </g>
+  <text x="14" y="115" font-size="13">sambungan</text>
+  <text x="14" y="132" font-size="13">¾″ ke 3″</text>
+</svg>
